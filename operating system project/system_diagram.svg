@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720">
+  <rect width="1400" height="720" fill="#f7f8fb"/>
+  <text x="700" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2937">System Resource Anomaly Diagnosis Agent</text>
+  <text x="700" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4b5563">Perception -> Detection -> Reasoning -> Action -> Output</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #d1d5db; stroke-width: 2; rx: 14; }
+      .title { font-family: Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #111827; }
+      .body { font-family: Arial, sans-serif; font-size: 15px; fill: #374151; }
+      .small { font-family: Arial, sans-serif; font-size: 14px; fill: #4b5563; }
+      .arrow { stroke: #2563eb; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect class="box" x="45" y="170" width="205" height="170"/>
+  <text class="title" x="147.5" y="215" text-anchor="middle">Operating System</text>
+  <text class="body" x="147.5" y="252" text-anchor="middle">CPU Usage</text>
+  <text class="body" x="147.5" y="278" text-anchor="middle">Memory Usage</text>
+  <text class="body" x="147.5" y="304" text-anchor="middle">Disk I/O</text>
+  <text class="body" x="147.5" y="330" text-anchor="middle">Top Processes</text>
+
+  <rect class="box" x="315" y="170" width="205" height="170"/>
+  <text class="title" x="417.5" y="213" text-anchor="middle">Perception</text>
+  <text class="body" x="417.5" y="252" text-anchor="middle">collector.py</text>
+  <text class="body" x="417.5" y="280" text-anchor="middle">psutil metrics</text>
+  <text class="small" x="417.5" y="316" text-anchor="middle">Collects system state</text>
+
+  <rect class="box" x="585" y="170" width="205" height="170"/>
+  <text class="title" x="687.5" y="213" text-anchor="middle">Detection</text>
+  <text class="body" x="687.5" y="252" text-anchor="middle">detector.py</text>
+  <text class="body" x="687.5" y="280" text-anchor="middle">Threshold rules</text>
+  <text class="small" x="687.5" y="316" text-anchor="middle">Finds anomalies</text>
+
+  <rect class="box" x="855" y="170" width="205" height="170"/>
+  <text class="title" x="957.5" y="213" text-anchor="middle">Reasoning</text>
+  <text class="body" x="957.5" y="252" text-anchor="middle">diagnoser.py</text>
+  <text class="body" x="957.5" y="280" text-anchor="middle">LLM API or fallback</text>
+  <text class="small" x="957.5" y="316" text-anchor="middle">Explains root cause</text>
+
+  <rect class="box" x="1125" y="170" width="205" height="170"/>
+  <text class="title" x="1227.5" y="213" text-anchor="middle">Action</text>
+  <text class="body" x="1227.5" y="252" text-anchor="middle">storage.py</text>
+  <text class="body" x="1227.5" y="280" text-anchor="middle">Alerts and reports</text>
+  <text class="small" x="1227.5" y="316" text-anchor="middle">Stores diagnosis</text>
+
+  <path class="arrow" d="M250 255 H305"/>
+  <path class="arrow" d="M520 255 H575"/>
+  <path class="arrow" d="M790 255 H845"/>
+  <path class="arrow" d="M1060 255 H1115"/>
+
+  <path class="arrow" d="M1228 340 V430"/>
+
+  <rect class="box" x="388" y="430" width="625" height="150"/>
+  <text class="title" x="700.5" y="472" text-anchor="middle">Output Layer</text>
+  <text class="body" x="700.5" y="510" text-anchor="middle">CLI Monitoring Output + Terminal Alert Display</text>
+  <text class="body" x="700.5" y="540" text-anchor="middle">Structured JSON Reports + Historical Log Recording</text>
+
+  <path class="arrow" d="M1013 505 H1115"/>
+
+  <rect class="box" x="1125" y="420" width="205" height="170"/>
+  <text class="title" x="1227.5" y="462" text-anchor="middle">Generated Files</text>
+  <text class="body" x="1227.5" y="500" text-anchor="middle">latest_metrics.json</text>
+  <text class="body" x="1227.5" y="528" text-anchor="middle">alerts.json</text>
+  <text class="body" x="1227.5" y="556" text-anchor="middle">agent.log</text>
+
+  <text x="700" y="660" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#374151">Real-world value: helps users detect and understand system slowdowns caused by resource anomalies.</text>
+</svg>
